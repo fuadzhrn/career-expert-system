@@ -1,0 +1,318 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    
+    background-color: #ffffff;
+    color: #575656;
+    line-height: 1.6;
+}
+h1{
+    font-size: 2.5em;
+    color: #004aad;
+    margin-bottom: 20px;
+}
+a.btn {
+    text-decoration: none;
+}
+a {
+    color: #092e5f;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-style: bold;
+}
+a:hover {
+    color: #092e5f;
+}
+p {
+    margin-bottom: 20px;
+    font-size: 1.2em;
+    color: #575656;
+    font-style: bold;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 100%;
+    background-color: #004aad;
+    padding: 20px 0;
+    box-shadow: 2px 0px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+.sidebar .logo h2 {
+    color: white;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.nav-links {
+    list-style: none;
+    padding-left: 0;
+}
+
+.nav-links li {
+    margin: 15px 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    display: block;
+    padding: 12px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+    border-radius: 5px;
+}
+
+.nav-links a:hover {
+    background-color: #0066cc;
+}
+
+/* Main Content */
+.main-content {
+    margin-left: 260px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+.dashboard-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px; /* Jarak antara tombol dan gambar */
+    margin-top: 40px;
+    flex-wrap: wrap; /* Agar responsif di layar kecil */
+}
+
+.dashboard-left {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dashboard-right {
+    max-width: 600px;
+}
+
+.dashboard-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+/* Tombol di tengah kiri gambar */
+.image-btn {
+    position: absolute;
+    top: 50%;
+    left: 20px;
+    transform: translateY(-50%);
+    text-decoration: none;
+    background-color: #004aad;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.image-btn:hover {
+    background-color: #0066cc;
+}
+
+/* Form Styling for Test */
+.form-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.question {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #333;
+    font-weight: 600;
+}
+
+label {
+    font-size: 16px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+input[type="radio"] {
+    margin-right: 8px;
+}
+
+/* Category Option Styling */
+.category-option {
+    margin-bottom: 15px;
+}
+
+/* Styling for Button */
+button, .btn {
+    padding: 12px 20px;
+    background-color: #004aad;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    text-align: center;
+    width: auto;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+
+/* Animasi saat kursor didekatkan - tombol membesar */
+button:hover, .btn:hover {
+    transform: scale(1.1);  /* Membesar 10% */
+    background-color: #0055cc; /* Mengubah warna saat hover */
+}
+
+button:hover, .btn:hover {
+    background-color: #0066cc;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    text-align: left;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    font-size: 16px;
+    text-align: left;
+}
+
+th {
+    background-color: #004aad;
+    color: white;
+    font-weight: bold;
+}
+
+tbody tr:hover {
+    background-color: #f4f4f4;
+}
+
+tbody tr:last-child {
+    border-bottom: none;
+}
+
+/* Test Result Styles */
+.test-result {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 30px;
+    text-align: center;
+}
+
+.test-result h2 {
+    font-size: 24px;
+    color: #004aad;
+    margin-bottom: 20px;
+}
+
+.test-result p {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.test-result .score {
+    font-weight: bold;
+    color: #004aad;
+    font-size: 22px;
+}
+
+.test-result .btn {
+    margin-top: 20px;
+    width: auto;
+}
+
+/* Footer Styles */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #004aad;
+    color: white;
+    margin-top: 50px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 200px;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        padding-left: 0;
+    }
+
+    .nav-links li {
+        margin: 10px 0;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 10px;
+    }
+
+    .test-result h2 {
+        font-size: 20px;
+    }
+
+    .test-result p {
+        font-size: 16px;
+    }
+
+    .test-result .score {
+        font-size: 20px;
+    }
+}
